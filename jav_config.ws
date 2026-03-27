@@ -1,7 +1,7 @@
 title=ProjectAlpha
-codebase=http://128.153.253.204
+codebase=https://128.153.253.204
 initial_class=client.class
-initial_jar=http://128.153.253.204/gamepack.jar
+initial_jar=http://localhost/gamepack.jar
 param=2=https://payments.jagex.com/
 param=3=true
 param=4=1
